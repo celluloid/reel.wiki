@@ -24,6 +24,8 @@ Reel::Server.run("0.0.0.0", 3000) do |connection|
 end
 ```
 
+For a more comprehensive example, please check out the [examples/websockets.rb](https://github.com/celluloid/reel/blob/master/examples/websockets.rb) example in Reel's "examples" directory.
+
 ## Using Webmachine
 
 The Reel adapter for Webmachine allows you to set a handler proc for incoming Websockets connections. Use the following syntax when configuring your application:
