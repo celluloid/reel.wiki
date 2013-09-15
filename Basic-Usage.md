@@ -25,4 +25,13 @@ This pulls in the following dependencies:
 * [Celluloid][celluloid]: a concurrent object framework for Ruby based on the Actor Model. Reel servers are implemented as Celluloid actors. Each one is a concurrent object running in its own thread.
 * [Celluloid::IO][celluloid-io]: event-driven I/O for Celluloid. Like EventMachine or Node.js, but uses Fibers in place of callbacks, and can communicate seamlessly with other Celluloid actors. Internally Celluloid::IO uses a [nio4r](https://github.com/celluloid/nio4r)-based reactor that can thunk to high performance system calls like epoll and kqueue which can handle waiting on large numbers of file descriptors from a single thread. This means Reel is a great fit for servers that handle large numbers of idle connections, such as streaming or Websockets servers.
 
+[celluloid]: https://github.com/celluloid/celluloid
+[celluloid-io]: https://github.com/celluloid/celluloid-io
+
 Reel is implemented as a Celluloid actor, and uses Celluloid::IO.
+
+```ruby
+Reel::Server.run('127.0.0.1', 3000)
+```
+
+The `#run` method being used here is defined by Celluloid itself. It tells Celluloid to [start an actor, then join the main thread to it](https://github.com/celluloid/celluloid/blob/master/lib/celluloid.rb#L224), effectively letting you run the server actor in the foreground. We also tell it to bind to `127.0.0.1` on port `3000`.
