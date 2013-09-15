@@ -5,3 +5,40 @@
 ```
 #<Reel::Request GET / HTTP/1.1 @headers={"User-Agent"=>"curl/7.24.0 (x86_64-apple-darwin12.0) libcurl/7.24.0 OpenSSL/0.9.8x zlib/1.2.5", "Host"=>"localhost:3000", "Accept"=>"*/*"}>
 ```
+
+The following methods can be used to obtain the request properties:
+
+#### HTTP method
+
+```
+>> request.method
+=> "GET"
+```
+
+#### Requested URL
+
+```
+>> request.url
+=> "/foobar?baz=quux"
+```
+
+#### Requested URI (as a Ruby URI object)
+
+```
+>> request.uri
+=> #<URI::Generic:0x007ff70b8ba588 URL:/foobar?baz=quux>
+```
+
+#### Requested path (without query string)
+
+```
+>> request.path
+=> "/foobar"
+```
+
+#### Requested query string
+
+```
+>> request.query_string
+=> "baz=quux"
+```
