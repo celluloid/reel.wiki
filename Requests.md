@@ -52,6 +52,7 @@ The following methods can be used to obtain the request properties:
  "Host"=>"localhost:3000",
  "Accept"=>"*/*"}
 
->> request["Host"] # shorthand
+# shorthand
+>> request["Host"] 
 => "localhost:3000"
 ```
