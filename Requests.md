@@ -67,7 +67,7 @@
 
 ## Using Reel::RequestBodies
 
-*See also: [Reel::RequestBody](http://rubydoc.info/github/celluloid/reel/master/Reel/RequestBody) Yardoc*
+*See also: [Reel::RequestBody Yardoc](http://rubydoc.info/github/celluloid/reel/master/Reel/RequestBody)*
 
 `Reel::RequestBody` is an object representing an incoming request body. Unlike frameworks like Rack (which mandates "rewindable input"), Reel has been proactively designed to support the streaming of request bodies, allowing you to handle them incrementally as they're uploaded to the server. It also supports methods for quickly consuming the request body as a string.
 
