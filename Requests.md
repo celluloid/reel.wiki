@@ -1,4 +1,4 @@
-*See also: [Reel::Request](http://rubydoc.info/github/celluloid/reel/master/Reel/Response) and [Reel::RequestMixin](http://rubydoc.info/github/celluloid/reel/master/Reel/RequestMixin) Yardocs*
+*See also: [Reel::Request](http://rubydoc.info/github/celluloid/reel/master/Reel/Request) and [Reel::RequestMixin](http://rubydoc.info/github/celluloid/reel/master/Reel/RequestMixin) Yardocs*
 
 `Reel::Request` objects represent an incoming HTTP request from a client. The following methods can be used to obtain the request properties:
 
