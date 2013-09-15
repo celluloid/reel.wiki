@@ -58,6 +58,13 @@
 => "1.1"
 ```
 
+#### Is this a Websocket request?
+
+```
+> request.websocket?
+=> true
+```
+
 #### Request body
 
 ```
