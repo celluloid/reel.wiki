@@ -1,7 +1,5 @@
 Reel exposes a low-level Ruby API which is great for high-performance applications. If you're looking to use Reel directly as a web server in the same way you would use Unicorn or Puma, you probably want to take a look at [Reel::Rack](https://github.com/celluloid/reel-rack).
 
-### Reel Hello World
-
 Here is a minimal example of how to create a simple "Hello World" web server with Reel:
 
 ```ruby
@@ -16,6 +14,8 @@ end
 
 Let's look at each of the parts of this and what they do:
 
+### Dependencies
+
 ```ruby
 require 'reel'
 ```
@@ -27,6 +27,8 @@ This pulls in the following dependencies:
 
 [celluloid]: https://github.com/celluloid/celluloid
 [celluloid-io]: https://github.com/celluloid/celluloid-io
+
+### Starting Reel::Server
 
 [Reel::Server][server] is implemented as a Celluloid actor, and uses Celluloid::IO to handle multiple incoming connections from a single thread in the same way that frameworks like EventMachine and Node.js are able to.
 
@@ -40,13 +42,18 @@ Reel's `initialize` method is passed the arguments `127.0.0.1`, telling it to bi
 
 Finally, we pass in a block that receives a `connection` as a parameter. This is a [Reel::Connection][connection] object that represents an individual client connected to Reel.
 
+### Iterating through Reel::Requests
+
 ```ruby
 connection.each_request do |request|
 ```
 
 It's possible to get more than one request per connection if the client is making use of things like [HTTP keepalive][keepalive] or [pipelining]. In order to support these features of HTTP, we can use `#each_request` to iterate through incoming connections.
 
+Each request takes the form of a [Reel::Request][request] object. Each request contains all of the stuff you'd ordinarily expect: a verb, a request URI, headers, a body, etc. Since this is just a simple Hello World example, we'll ignore that stuff for now.
+
 [server]: http://rubydoc.info/github/celluloid/reel/master/Reel/Server
 [connection]: http://rubydoc.info/github/celluloid/reel/master/Reel/Connection
+[requests]: http://rubydoc.info/github/celluloid/reel/master/frames
 [keepalive]: https://en.wikipedia.org/wiki/HTTP_persistent_connection
 [pipelining]: https://en.wikipedia.org/wiki/HTTP_pipelining
