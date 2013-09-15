@@ -34,4 +34,10 @@ Reel is implemented as a Celluloid actor, and uses Celluloid::IO.
 Reel::Server.run('127.0.0.1', 3000) do |connection|
 ```
 
-The `#run` method being used here is defined by Celluloid itself. It tells Celluloid to [start an actor, then join the main thread to it](https://github.com/celluloid/celluloid/blob/master/lib/celluloid.rb#L224), effectively letting you run the server actor in the foreground. We also tell it to bind to `127.0.0.1` on port `3000`.
+The `#run` method being used here is defined by Celluloid itself. It tells Celluloid to [start an actor, then join the main thread to it](https://github.com/celluloid/celluloid/blob/master/lib/celluloid.rb#L224), effectively letting you run the server actor in the foreground. The arguments passed to the `run` method are delegated to `Reel::Server#initialize`.
+
+Reel's `initialize` method is passed the arguments `127.0.0.1`, telling it to bind to localhost, and `3000`, the port to bind to. 
+
+Finally, we pass in a block that receives a `connection` as a parameter. This is a [Reel::Connection][connection] object that represents an individual client connected to Reel.
+
+[connection]: http://rubydoc.info/github/celluloid/reel/master/Reel/Connection
