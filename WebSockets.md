@@ -34,8 +34,8 @@ The Reel adapter for Webmachine allows you to set a handler proc for incoming We
 app.configure do |config|
   # Handler for incoming websockets
   config.adapter_options[:websocket_handler] = proc do |websocket|
-    # socket is a Reel::WebSocket
-    socket << "hello, world"
+    # websocket is a Reel::WebSocket
+    websocket << "hello, world"
   end
 end
 ```
