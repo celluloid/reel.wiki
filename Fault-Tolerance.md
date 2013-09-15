@@ -1,4 +1,4 @@
-*NOTE: due to a bug, [Reel does not reboot properly on OS X on a crash](https://github.com/celluloid/reel/issues/92)*
+**NOTE**: due to a bug, [Reel does not reboot properly on OS X on a crash](https://github.com/celluloid/reel/issues/92)
 
 Celluloid includes a [supervision framework][celluloid-supervisors] for automatically restarting actors that crash. 
 
