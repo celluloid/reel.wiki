@@ -39,3 +39,19 @@ If the second parameter is a `Hash`, it will be treated as the response headers:
 ```ruby
 Reel::Response.new(:found, {Location: "/elsewhere/"})
 ```
+
+### Status and Body
+
+If the second parameter is a `String` or an `Enumerable` (which *isn't* a `Hash`) it will be treated as the body.
+
+`String` example:
+
+```ruby
+Reel::Response.new(:ok, "Hello, World")
+```
+
+`Enumerable` example:
+
+```ruby
+Reel::Response.new(:ok, ["Hello", "World"])
+```
