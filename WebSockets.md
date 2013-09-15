@@ -1,0 +1,1 @@
+*See also: [Reel::WebSocket Yardoc](http://rubydoc.info/github/celluloid/reel/master/Reel/WebSocket)*
