@@ -6,7 +6,7 @@
 * [[Requests]]: Handling incoming requests and stream their request bodies
 * [[Responses]]: Sending responses back to clients, potentially streaming data in the process
 * [[WebSockets]]: Information for using Reel's native Websockets support
-* [[HTTPS]]: Transport Layer Encryption support of Reel's HTTP connections  
+* [[HTTPS]]: Transport Layer Encryption support
 
 ## Leveraging Celluloid
 
