@@ -6,6 +6,10 @@
 * [[Responses]]: Sending responses back to clients, potentially streaming data in the process
 * [[WebSockets]]: Information for using Reel's native Websockets support
 
+## Leveraging Celluloid
+
+* [[Connection Management]]: Using `Reel::Connection#detach` to hand off connections to other actors/threads
+
 ## Rack Adapter
 
 * [Reel::Rack Wiki][reel-rack]: Information about using Reel with Rack, including running [Rails on Reel][rails-on-reel]!
