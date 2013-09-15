@@ -1,0 +1,1 @@
+*See also: [Reel::Response Yardoc](http://rubydoc.info/github/celluloid/reel/master/Reel/Response)*
