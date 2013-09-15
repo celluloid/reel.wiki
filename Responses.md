@@ -37,5 +37,5 @@ Reel::Response.new(200)
 If the second parameter is a `Hash`, it will be treated as the response headers:
 
 ```ruby
-Reel::Response.new(:found, {Location: "/elsewhere/})
+Reel::Response.new(:found, {Location: "/elsewhere/"})
 ```
