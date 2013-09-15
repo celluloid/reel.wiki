@@ -84,3 +84,7 @@ connection.close
 ```
 
 This API is admittedly a bit clunky. It would probably make more sense to write to the response object! If you agree, cruise by https://github.com/celluloid/reel/issues/91
+
+## Server-Sent Events
+
+Reel can be used to implement server-sent events, however it does not have built-in support for them. To see how to build them on top of Reel, check out the [Server Sent Events Example](https://github.com/celluloid/reel/blob/master/examples/server_sent_events.rb)
