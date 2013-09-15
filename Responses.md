@@ -65,3 +65,22 @@ You can specify all three as a `Symbol/Integer` status, `Hash` of headers, and a
 ```ruby
 Reel::Response.new(:ok, {"content-type" => "application/json"}, "['mmmkay']")
 ```
+
+## Chunked Streaming
+
+Reel supports streaming responses using HTTP/1.1's [chunked transfer encoding](https://en.wikipedia.org/wiki/Chunked_transfer_encoding) feature.
+
+This is the current API for using this feature:
+
+```ruby
+# Sending transfer_encoding chunked without a body enables streaming mode
+request.respond :ok, :transfer_encoding => :chunked
+
+# This will send individual chunks
+request << "Hello"
+request << "World"
+request.finish_response # Write trailer and reset connection to header mode
+connection.close
+```
+
+This API is admittedly a bit clunky. It would probably make more sense to write to the response object! If you agree, cruise by https://github.com/celluloid/reel/issues/91
