@@ -18,7 +18,7 @@ end
 
 ## Constructing Responses
 
-There are three valid method signatures for constructing a response:
+There are four valid method signatures for constructing a response:
 
 ### Shorthand (status only)
 
@@ -32,3 +32,10 @@ or with an integer status code:
 Reel::Response.new(200)
 ```
 
+### Status and Headers
+
+If the second parameter is a `Hash`, it will be treated as the response headers:
+
+```ruby
+Reel::Response.new(:found, {Location: "/elsewhere/})
+```
