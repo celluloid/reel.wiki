@@ -22,3 +22,14 @@ Reel::SSLServer.run("127.0.0.1", 3000, ssl_options) do |connection|
   end
 end
 ```
+
+#### SSL Options
+
+The following options are currently supported:
+
+* `:cert`: (String) the SSL certificate for this particular server. This file also needs to contain any intermediate certs needed to reach a trust root concatenated together with it.
+* `:key`: (String) the SSL private key associated with the above SSL certificate.
+
+#### Validating HTTPS client certs (Mutual Authentication)
+
+Reel does not presently support validation of HTTPS client certificates. If you'd like support for this [swing by issue #94: HTTPS client certificate validation](https://github.com/celluloid/reel/issues/94).
