@@ -40,6 +40,8 @@ If the second parameter is a `Hash`, it will be treated as the response headers:
 Reel::Response.new(:found, {Location: "/elsewhere/"})
 ```
 
+**NOTE**: This method allows a streaming body to be supplied after-the-fact. See "Chunked Streaming" section below.
+
 ### Status and Body
 
 If the second parameter is a `String` or an `Enumerable` (which *isn't* a `Hash`) it will be treated as the body.
@@ -54,4 +56,12 @@ Reel::Response.new(:ok, "Hello, World")
 
 ```ruby
 Reel::Response.new(:ok, ["Hello", "World"])
+```
+
+### Status, Headers, and Body
+
+You can specify all three as a `Symbol/Integer` status, `Hash` of headers, and a `String` or `Enumerable` body:
+
+```ruby
+Reel::Response.new(:ok, {"content-type" => "application/json"}, "['mmmkay']")
 ```
