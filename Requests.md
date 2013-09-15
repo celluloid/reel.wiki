@@ -101,4 +101,5 @@ The `#readpartial` method of `Reel::RequestBody` can be used to incrementally st
 >> request.body.each { |chunk| puts chunk }
 hello,
 world!
+=> nil
 ```
