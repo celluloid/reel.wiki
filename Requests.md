@@ -67,4 +67,38 @@
 
 ## Using Reel::RequestBodies
 
-*See also: [Reel::RequestBody](http://rubydoc.info/github/celluloid/reel/master/Reel/RequestBody)*
+*See also: [Reel::RequestBody](http://rubydoc.info/github/celluloid/reel/master/Reel/RequestBody) Yardoc*
+
+`Reel::RequestBody` is an object representing an incoming request body. Unlike frameworks like Rack (which mandates "rewindable input"), Reel has been proactively designed to support the streaming of request bodies, allowing you to handle them incrementally as they're uploaded to the server. It also supports methods for quickly consuming the request body as a string.
+
+#### Obtaining the request body as a String
+
+```
+>> request.body.to_s
+=> "hello, world!"
+```
+
+#### Streaming the request body with #readpartial
+
+The `#readpartial` method of `Reel::RequestBody` can be used to incrementally stream the body:
+
+```
+>> request.body.readpartial(3)
+=> "hel"
+>> request.body.readpartial(5)
+=> "lo,wo"
+>> request.body.readpartial(10)
+=> "rld!"
+>> request.body.readpartial(10)
+=> nil
+```
+
+#### Streaming the body as a Enumerable
+
+`Reel::RequestBody` is an `Enumerable`, so you can use the `#each` method to iterate over it:
+
+```
+>> request.body.each { |chunk| puts chunk }
+hello,
+world!
+```
