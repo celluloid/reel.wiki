@@ -17,7 +17,7 @@ end
 Let's look at each of the parts of this and what they do:
 
 ```ruby
-require 'reel'`
+require 'reel'
 ```
 
 This pulls in the following dependencies:
