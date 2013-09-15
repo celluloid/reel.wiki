@@ -8,7 +8,7 @@
 
 ## Leveraging Celluloid
 
-* [[Connection Management]]: Using `Reel::Connection#detach` to hand off connections to other actors/threads
+* [[Connection Management]]: How Reel manages connections and handing them off with  `Reel::Connection#detach`
 
 ## Rack Adapter
 
