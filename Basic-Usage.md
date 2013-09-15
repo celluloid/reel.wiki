@@ -62,7 +62,9 @@ To do that, we call the `#respond` method of [Reel::Request][request], with some
 request.respond :ok, "hello, world!"
 ```
 
-The first important thing to know is that using the `#respond` method is merely shorthand for constructing a [Reel::Response][response] object (you can [see where that happens in connection.rb](https://github.com/celluloid/reel/blob/master/lib/reel/connection.rb#L103)).
+The important thing to know is that using the `#respond` method is merely shorthand for constructing a [Reel::Response][response] object (you can [see where that happens in connection.rb](https://github.com/celluloid/reel/blob/master/lib/reel/connection.rb#L103)).
+
+This line sends an HTTP/1.1 200 OK response back to the client, with the body `"hello, world!"`
 
 [server]: http://rubydoc.info/github/celluloid/reel/master/Reel/Server
 [connection]: http://rubydoc.info/github/celluloid/reel/master/Reel/Connection
