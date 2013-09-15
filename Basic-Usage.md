@@ -28,7 +28,7 @@ This pulls in the following dependencies:
 [celluloid]: https://github.com/celluloid/celluloid
 [celluloid-io]: https://github.com/celluloid/celluloid-io
 
-Reel is implemented as a Celluloid actor, and uses Celluloid::IO.
+[Reel::Server][server] is implemented as a Celluloid actor, and uses Celluloid::IO to handle multiple incoming connections from a single thread in the same way that frameworks like EventMachine and Node.js are able to.
 
 ```ruby
 Reel::Server.run('127.0.0.1', 3000) do |connection|
@@ -40,4 +40,5 @@ Reel's `initialize` method is passed the arguments `127.0.0.1`, telling it to bi
 
 Finally, we pass in a block that receives a `connection` as a parameter. This is a [Reel::Connection][connection] object that represents an individual client connected to Reel.
 
+[server]: http://rubydoc.info/github/celluloid/reel/master/Reel/Server
 [connection]: http://rubydoc.info/github/celluloid/reel/master/Reel/Connection
