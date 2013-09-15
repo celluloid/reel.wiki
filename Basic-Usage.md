@@ -52,8 +52,21 @@ It's possible to get more than one request per connection if the client is makin
 
 Each request takes the form of a [Reel::Request][request] object. Each request contains all of the stuff you'd ordinarily expect: a verb, a request URI, headers, a body, etc. Since this is just a simple Hello World example, we'll ignore that stuff for now.
 
+### Sending responses
+
+Now that we have a request, we'd like to respond to it! Since this is a simple Hello World server, we're not going to care about the request at all, and will just respond with "hello world" no matter what request anyone sends us.
+
+To do that, we call the `#respond` method of [Reel::Request][request], with some parameters describing the type of response we'd like to send:
+
+```ruby
+request.respond :ok, "hello, world!"
+```
+
+The first important thing to know is that using the `#respond` method is merely shorthand for constructing a [Reel::Response][response] object (you can [see where that happens in connection.rb](https://github.com/celluloid/reel/blob/master/lib/reel/connection.rb#L103)).
+
 [server]: http://rubydoc.info/github/celluloid/reel/master/Reel/Server
 [connection]: http://rubydoc.info/github/celluloid/reel/master/Reel/Connection
-[requests]: http://rubydoc.info/github/celluloid/reel/master/frames
+[request]: http://rubydoc.info/github/celluloid/reel/master/Reel/Request
+[response]: http://rubydoc.info/github/celluloid/reel/master/Reel/Response
 [keepalive]: https://en.wikipedia.org/wiki/HTTP_persistent_connection
 [pipelining]: https://en.wikipedia.org/wiki/HTTP_pipelining
