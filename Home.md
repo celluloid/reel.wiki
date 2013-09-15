@@ -1,6 +1,6 @@
 ## Ruby API
 
-* [[FAQ]]: Frequently asked questions about Reel
+* [[Frequently Asked Questions]]: Have a question? Start here maybe!
 * [[Basic Usage]]: Simple, easy-to-use API for launching Reel directly from Ruby
 * [[Subclassing Reel::Server]]: Create your own HTTP server from a `Reel::Server` base (Advanced Usage)
 * [[Requests]]: Handling incoming requests and stream their request bodies
