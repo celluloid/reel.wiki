@@ -56,3 +56,10 @@ The following methods can be used to obtain the request properties:
 >> request["Host"] 
 => "localhost:3000"
 ```
+
+#### HTTP version requested
+
+```
+>> request.version
+=> "1.1"
+```
