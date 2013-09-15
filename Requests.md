@@ -97,7 +97,7 @@ The `#readpartial` method of `Reel::RequestBody` can be used to incrementally st
 
 `Reel::RequestBody` is an `Enumerable`, so you can use the `#each` method to iterate over it:
 
-```
+```ruby
 >> request.body.each { |chunk| puts chunk }
 hello,
 world!
