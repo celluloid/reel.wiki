@@ -4,6 +4,7 @@
 * [[Subclassing Reel::Server]]: Create your own HTTP server from a `Reel::Server` base (Advanced Usage)
 * [[Requests]]: Handling incoming requests and stream their request bodies
 * [[Responses]]: Sending responses back to clients, potentially streaming data in the process
+* [[Websockets]]: Information for using Reel's native Websockets support
 
 ## Rack Adapter
 
