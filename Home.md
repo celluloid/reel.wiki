@@ -14,4 +14,4 @@
 
 ## Webmachine Adapter
 
-* [[Webmachine Example]]: an example of a Webmachine application running on Reel
+* [[Webmachine Adapter]]: examples and usage for running Webmachine applications running on Reel
