@@ -31,7 +31,7 @@ This pulls in the following dependencies:
 Reel is implemented as a Celluloid actor, and uses Celluloid::IO.
 
 ```ruby
-Reel::Server.run('127.0.0.1', 3000) do |connection| ...
+Reel::Server.run('127.0.0.1', 3000) do |connection|
 ```
 
 The `#run` method being used here is defined by Celluloid itself. It tells Celluloid to [start an actor, then join the main thread to it](https://github.com/celluloid/celluloid/blob/master/lib/celluloid.rb#L224), effectively letting you run the server actor in the foreground. We also tell it to bind to `127.0.0.1` on port `3000`.
