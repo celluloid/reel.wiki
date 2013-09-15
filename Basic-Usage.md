@@ -40,5 +40,13 @@ Reel's `initialize` method is passed the arguments `127.0.0.1`, telling it to bi
 
 Finally, we pass in a block that receives a `connection` as a parameter. This is a [Reel::Connection][connection] object that represents an individual client connected to Reel.
 
+```ruby
+connection.each_request do |request|
+```
+
+It's possible to get more than one request per connection if the client is making use of things like [HTTP keepalive][keepalive] or [pipelining]. In order to support these features of HTTP, we can use `#each_request` to iterate through incoming connections.
+
 [server]: http://rubydoc.info/github/celluloid/reel/master/Reel/Server
 [connection]: http://rubydoc.info/github/celluloid/reel/master/Reel/Connection
+[keepalive]: https://en.wikipedia.org/wiki/HTTP_persistent_connection
+[pipelining]: https://en.wikipedia.org/wiki/HTTP_pipelining
