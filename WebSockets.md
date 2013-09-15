@@ -3,7 +3,7 @@
 Reel has native support for WebSockets through the `Reel::WebSocket` class. You can obtain one of these objects by calling the `#websocket` method on a `Reel::Request`. This will hijack the socket from the underlying `Reel::Connection`. Here's how it's done:
 
 ```
-require 'reel'
+require "reel"
 
 Reel::Server.run("0.0.0.0", 3000) do |connection|
   connection.each_request do |request|
