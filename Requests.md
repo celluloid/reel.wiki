@@ -1,1 +1,1 @@
-*See also: [Reel::Request YARDocs](http://rubydoc.info/github/celluloid/reel/master/Reel/Response)]*
+*See also: [Reel::Request Yardocs](http://rubydoc.info/github/celluloid/reel/master/Reel/Response)*
