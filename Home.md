@@ -2,7 +2,8 @@
 
 * [[Basic Usage]]: Simple, easy-to-use API for launching Reel directly from Ruby
 * [[Subclassing Reel::Server]]: Create your own HTTP server from a `Reel::Server` base (Advanced Usage)
-* [[Streaming Requests]]: Handle incoming requests incrementally
+* [[Requests]]: Handling incoming requests and stream their request bodies
+* [[Responses]]: Sending responses back to clients, potentially streaming data in the process
 
 ## Rack Adapter
 
