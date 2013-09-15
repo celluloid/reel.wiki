@@ -21,3 +21,5 @@ rescue Interrupt
   supervisor.terminate
 end
 ```
+
+For more information on Celluloid's `#supervise` method, please see the [Celluloid source code's implementation of #supervise](https://github.com/celluloid/celluloid/blob/master/lib/celluloid.rb#L199)
