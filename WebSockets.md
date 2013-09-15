@@ -23,3 +23,17 @@ Reel::Server.run("0.0.0.0", 3000) do |connection|
   end
 end
 ```
+
+## Using Webmachine
+
+The Reel adapter for Webmachine allows you to set a handler proc for incoming Websockets connections. Use the following syntax when configuring your application:
+
+```ruby
+app.configure do |config|
+  # Handler for incoming websockets
+  config.adapter_options[:websocket_handler] = proc do |websocket|
+    # socket is a Reel::WebSocket
+    socket << "hello, world"
+  end
+end
+```
