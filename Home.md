@@ -1,7 +1,7 @@
 ## Ruby API
 
-* [[Basic Usage]]: Use Reel directly from Ruby
-* [[Subclassing Reel]]: Create your own HTTP server using Reel as a toolkit
+* [[Basic Usage]]: Simple, easy-to-use API for launching Reel directly from Ruby
+* [[Subclassing Reel]]: Create your own HTTP server using Reel as a toolkit (Advanced Usage)
 * [[Streaming Requests]]: Handle incoming requests incrementally
 
 ## Rack Adapter
