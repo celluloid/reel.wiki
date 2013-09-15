@@ -16,11 +16,11 @@ connection.each_request do |request|
 end
 ```
 
-### Constructing Responses
+## Constructing Responses
 
 There are three valid method signatures for constructing a response:
 
-#### Shorthand (status only)
+### Shorthand (status only)
 
 ```ruby
 Reel::Response.new(:ok)
