@@ -65,6 +65,6 @@
 => #<Reel::RequestBody:3fd5a89e1cc8 @streaming=false>
 ```
 
-### Using Reel::RequestBodies
+## Using Reel::RequestBodies
 
 *See also: [Reel::RequestBody](http://rubydoc.info/github/celluloid/reel/master/Reel/RequestBody)*
