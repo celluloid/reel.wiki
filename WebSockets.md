@@ -1,6 +1,6 @@
 *See also: [Reel::WebSocket Yardoc](http://rubydoc.info/github/celluloid/reel/master/Reel/WebSocket)*
 
-## Using Reel's native API
+## Using Reel's native WebSockets API
 
 Reel has native support for WebSockets through the `Reel::WebSocket` class. You can obtain one of these objects by calling the `#websocket` method on a `Reel::Request`. This will hijack the socket from the underlying `Reel::Connection`. Here's how it's done:
 
