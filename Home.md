@@ -9,7 +9,7 @@
 ## Leveraging Celluloid
 
 * [[Connection Management]]: How Reel manages connections and handing them off with  `Reel::Connection#detach`
-* [[Supervisors]]: Use Celluloid's built-in supervision support to handle server crashes
+* [[Fault Tolerance]]: Use Celluloid's built-in supervision support to handle server crashes
 
 ## Rack Adapter
 
