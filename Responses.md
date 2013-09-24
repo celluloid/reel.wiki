@@ -1,6 +1,6 @@
 *See also: [Reel::Response Yardoc](http://rubydoc.info/github/celluloid/reel/master/Reel/Response)*
 
-The `Reel::Response` class handles sending a response back to a client. You should always send a response by calling the `#response` method of a `Reel::Request`:
+The `Reel::Response` class handles sending a response back to a client. You should always send a response by calling the `#respond` method of a `Reel::Request`:
 
 ```ruby
 connection.each_request do |request|
