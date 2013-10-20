@@ -34,3 +34,7 @@ Note this line specifically, and the `spy: true` option:
 ```ruby
 Reel::Server.run(addr, port, spy: true) do |connection|
 ```
+
+When spying is active, Reel will automatically log all server traffic to the console:
+
+![Reel Spy](http://i.imgur.com/tOjmdcw.png)
