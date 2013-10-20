@@ -8,6 +8,10 @@
 * [[WebSockets]]: Information for using Reel's native Websockets support
 * [[HTTPS]]: Transport Layer Encryption support
 
+## Debugging
+
+* [[Spy]]: Snoop on traffic to Reel servers
+
 ## Leveraging Celluloid
 
 * [[Connection Management]]: How Reel manages connections and handing them off with  `Reel::Connection#detach`
