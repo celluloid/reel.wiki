@@ -15,7 +15,7 @@ require 'reel'
 addr, port = '127.0.0.1', 1234
 
 puts "*** Starting server on http://#{addr}:#{port}"
-Reel::Server.run(addr, port, spy: true) do |connection|
+Reel::Server::HTTP.run(addr, port, spy: true) do |connection|
   # For keep-alive support
   connection.each_request do |request|
     # Ordinarily we'd route the request here, e.g.
@@ -32,7 +32,7 @@ end
 Note this line specifically, and the `spy: true` option:
 
 ```ruby
-Reel::Server.run(addr, port, spy: true) do |connection|
+Reel::Server::HTTP.run(addr, port, spy: true) do |connection|
 ```
 
 When spying is active, Reel will automatically log all server traffic to the console:
