@@ -12,7 +12,7 @@ Simply changing the constant you use in your code as mentioned above will solve 
 
 Observe what `Server::HTTP` does:
 
-```
+```ruby
 module Reel
   class Server
     class HTTP < Server
@@ -39,7 +39,7 @@ Everything comes down to this line: `super(server, options, &callback)`
 
 What you are doing when you are creating a new `Reel::Server` protocol, is creating an initializer which prepares a `Celluloid::IO` socket server. Unless something special is needed, `Reel::Server` provides you the methods `run`, `shutdown`, `handle_connection` and all the other methods involved in maintaining a socket. So compare the above with `Server::SSL` to see the contrast, and how certain methods can be over-ridden to provide special handling:
 
-```
+```ruby
 module Reel
   # Base class for Reel servers.
   #
