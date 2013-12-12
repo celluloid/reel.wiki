@@ -9,7 +9,7 @@ To use this feature, we call the `#supervise` method on `Reel::Server`. This met
 ```ruby
 require 'reel'
 
-supervisor = Reel::Server.supervise('127.0.0.1', 3000) do |connection|
+supervisor = Reel::Server::HTTP.supervise('127.0.0.1', 3000) do |connection|
   connection.each_request do |request|
     request.respond :ok, "hello, world!"
   end
