@@ -1,3 +1,12 @@
+### Q: What happened to `Reel::Server`? Every `Reel` Server I've ever written is broken!
+
+A: `Reel` is now a [[Multi-Protocol Server]], which means:
+
+* `Reel::Server` became `Reel::Server::HTTP`
+* `Reel::SSLServer` became `Reel::Server::SSL`
+
+Simply change the constant you use in your code as mentioned above to solve your broken code.
+
 ### Q: Is there a "reel" command line application I can use to launch a web server, like "unicorn" or "puma"?
 
 A: Yes, but it doesn't come in the Reel gem. [You're looking for the `reel-rack` application, which comes in the Reel::Rack gem][reel-rack].
