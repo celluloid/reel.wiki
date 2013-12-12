@@ -1,4 +1,4 @@
-Reel was first implemented solely as `Reel::Server`, implying the HTTP protocol. But SSL and UNIX servers were added and began to be widely used. This began to cause problems, but gestured to the evolution of Reel into a multi-protocol server.
+Reel was first implemented solely as `Reel::Server`, implying the HTTP protocol. But SSL and UNIX servers were added and began to be widely used. This began to cause problems with what each initializer needed to begin a new server instance, but it gestured to the evolution of Reel into a multi-protocol server.
 
 As Reel adapted, this caused:
 
