@@ -5,7 +5,7 @@ Here is a minimal example of how to create a simple "Hello World" web server wit
 ```ruby
 require 'reel'
 
-Reel::Server.run('127.0.0.1', 3000) do |connection|
+Reel::Server::HTTP.run('127.0.0.1', 3000) do |connection|
   connection.each_request do |request|
     request.respond :ok, "hello, world!"
   end
@@ -28,15 +28,15 @@ This pulls in the following dependencies:
 [celluloid]: https://github.com/celluloid/celluloid
 [celluloid-io]: https://github.com/celluloid/celluloid-io
 
-### Starting Reel::Server
+### Starting Reel::Server::HTTP
 
-[Reel::Server][server] is implemented as a Celluloid actor, and uses Celluloid::IO to handle multiple incoming connections from a single thread in the same way that frameworks like EventMachine and Node.js are able to.
+[Reel::Server::HTTP][server] is implemented as a Celluloid actor, and uses Celluloid::IO to handle multiple incoming connections from a single thread in the same way that frameworks like EventMachine and Node.js are able to.
 
 ```ruby
-Reel::Server.run('127.0.0.1', 3000) do |connection|
+Reel::Server::HTTP.run('127.0.0.1', 3000) do |connection|
 ```
 
-The `#run` method being used here is defined by Celluloid itself. It tells Celluloid to [start an actor, then join the main thread to it](https://github.com/celluloid/celluloid/blob/master/lib/celluloid.rb#L224), effectively letting you run the server actor in the foreground. The arguments passed to the `run` method are delegated to `Reel::Server#initialize`.
+The `#run` method being used here is defined by Celluloid itself. It tells Celluloid to [start an actor, then join the main thread to it](https://github.com/celluloid/celluloid/blob/master/lib/celluloid.rb#L224), effectively letting you run the server actor in the foreground. The arguments passed to the `run` method are delegated to `Reel::Server::HTTP#initialize`.
 
 Reel's `initialize` method is passed the arguments `127.0.0.1`, telling it to bind to localhost, and `3000`, the port to bind to. 
 
@@ -70,7 +70,7 @@ This line sends an HTTP/1.1 200 OK response back to the client, with the body `"
 
 * *See [[Responses]] for more information about sending responses*
 
-[server]: http://rubydoc.info/github/celluloid/reel/master/Reel/Server
+[server]: http://rubydoc.info/github/celluloid/reel/master/Reel/Server/HTTP
 [connection]: http://rubydoc.info/github/celluloid/reel/master/Reel/Connection
 [request]: http://rubydoc.info/github/celluloid/reel/master/Reel/Request
 [response]: http://rubydoc.info/github/celluloid/reel/master/Reel/Response
