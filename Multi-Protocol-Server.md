@@ -8,7 +8,7 @@ As Reel adapted, this caused:
 
 Simply changing the constant you use in your code as mentioned above will solve your broken code, after this major change. But in addition to breaking all previous code, this opens up an entirely new area in Reel. Now new protocols are easy to add to Reel.
 
-###Howto Add New Protocols
+###How To Add New Protocols
 
 Observe what `Server::HTTP` does:
 
