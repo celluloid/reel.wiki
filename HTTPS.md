@@ -1,4 +1,4 @@
-*See also: [Reel::SSlServer Yardoc](http://rubydoc.info/github/celluloid/reel/master/Reel/SSLServer)*
+*See also: [Reel::Server::SSL Yardoc](http://rubydoc.info/github/celluloid/reel/master/Reel/Server::SSL)*
 
 Reel supports Transport Layer Encryption (TLS) via [Ruby's OpenSSL][openssl] binding on MRI/Rubinius and the [jruby-openssl][jruby-openssl] gem on JRuby (which is based on [BouncyCastle][bouncycastle])
 
@@ -16,7 +16,7 @@ ssl_options = {
   :key  => File.read("server.key")
 }
 
-Reel::SSLServer.run("127.0.0.1", 3000, ssl_options) do |connection|
+Reel::Server::SSL.run("127.0.0.1", 3000, ssl_options) do |connection|
   connection.each_request do |request|
     request.respond :ok, "hello, world!"
   end
