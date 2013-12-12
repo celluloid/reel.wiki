@@ -1,4 +1,4 @@
-*See also: [Reel::Server::SSL Yardoc](http://rubydoc.info/github/celluloid/reel/master/Reel/Server::SSL)*
+*See also: [Reel::Server::SSL Yardoc](http://rubydoc.info/github/celluloid/reel/master/Reel/Server/SSL)*
 
 Reel supports Transport Layer Encryption (TLS) via [Ruby's OpenSSL][openssl] binding on MRI/Rubinius and the [jruby-openssl][jruby-openssl] gem on JRuby (which is based on [BouncyCastle][bouncycastle])
 
