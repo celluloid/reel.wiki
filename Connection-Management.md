@@ -1,7 +1,7 @@
 By default Reel handles the entire lifecycle of a connection for you:
 
 ```ruby
-Reel::Server.run('127.0.0.1', 3000) do |connection|
+Reel::Server::HTTP.run('127.0.0.1', 3000) do |connection|
   # BUT WHAT HAPPENS IF IT EXPLODES???
   connection.each_request do |request|
     request.respond :ok, "hello, world!"
@@ -35,7 +35,7 @@ class MyConnectionHandler
   end
 end
 
-Reel::Server.run('127.0.0.1', 3000) do |connection|
+Reel::Server::HTTP.run('127.0.0.1', 3000) do |connection|
   # We're handing this connection off to another actor, so
   # we detach it first before handing it off
   connection.detach
