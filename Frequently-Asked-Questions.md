@@ -1,6 +1,6 @@
 ### Q: What happened to `Reel::Server`? Every `Reel` Server I've ever written is broken!
 
-A: `Reel` is now a [[Multi-Protocol Server]], which means:
+A: `Reel` is now a [[Multi-Protocol Server]] by design, which means:
 
 * `Reel::Server` became `Reel::Server::HTTP`
 * `Reel::SSLServer` became `Reel::Server::SSL`
