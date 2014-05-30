@@ -7,7 +7,7 @@ Reel has native support for WebSockets through the `Reel::WebSocket` class. You 
 ```ruby
 require "reel"
 
-Reel::Server.run("0.0.0.0", 3000) do |connection|
+Reel::Server::HTTP.run("0.0.0.0", 3000) do |connection|
   connection.each_request do |request|
     # WebSocket support
     if request.websocket?
