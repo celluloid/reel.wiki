@@ -1,4 +1,4 @@
-**NOTE:** This feature is available in Reel master and will be released in Reel 0.5. It is not available in the present gem release.
+**NOTE:** This feature is available in Reel 0.5.0+
 
 Reel allows you to snoop on incoming HTTP(S) connections, seeing what data is sent/received in realtime. This is useful for debugging Reel's realtime features including HTTP pipelining and websockets.
 
